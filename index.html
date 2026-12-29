@@ -123,6 +123,24 @@ a:hover>.play{background:var(--p)}a:hover>.play:after{border-left-color:var(--t)
 .pic{display:block;border:0}.pic img{object-position:50% 42%}.pic b{position:absolute;left:16px;bottom:16px;padding:7px 14px;border-radius:99px;background:#0c0c0cc9;font-weight:500;font-size:15px;color:var(--ink)}
 </style>
 <div class="mq r" id="work" data-on="home" style="--w:.6s"><div id="mq"></div></div>
+<style>
+.tr{padding-top:clamp(30px,4vw,56px)}
+.tv{position:relative;aspect-ratio:2.35;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 60px 120px -60px #000,inset 0 0 0 1px #ffffff26}
+.tv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}.tv.sw video{opacity:0}
+.tv:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0009);pointer-events:none}
+.tc{position:absolute;z-index:2;left:20px;bottom:18px;display:flex;gap:10px}
+.tc button{height:44px;padding:0 18px;border:1px solid #ffffff59;border-radius:99px;background:#0c0c0cb8;color:var(--ink);font:inherit;font-size:14px;cursor:pointer;transition:.25s}.tc button:hover{border-color:var(--a);color:var(--a)}
+.tb{position:absolute;z-index:2;left:0;right:0;bottom:0;height:3px;background:#ffffff2e}.tb i{display:block;height:100%;width:100%;background:var(--a);transform:scaleX(0);transform-origin:0 50%}
+.ti{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px;margin-top:24px}
+.ti small{display:block;font-size:14px;color:var(--a);margin-bottom:4px}.ti h2{font-size:clamp(25px,3.6vw,48px);min-width:7em}
+.tn{display:flex;align-items:center;gap:2px;margin-inline:-10px}
+.tn button{min-width:44px;height:44px;padding:0;border:0;background:none;color:var(--sand);font:inherit;font-size:16px;font-variant-numeric:tabular-nums;cursor:pointer;transition:.25s}
+.tn button:hover,.tn [aria-pressed=true]{color:var(--a)}.tn [aria-pressed=true]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+.tn .ar:before{content:"";display:inline-block;width:10px;height:10px;border:solid;border-width:2px 2px 0 0;rotate:45deg}.tn .ar:first-child:before{rotate:-135deg}
+@media(max-width:760px){.tv{aspect-ratio:16/10;border-radius:20px}.tc{left:12px;bottom:14px}.ti>.btn{order:3}.tn{order:2;flex:1 0 100%;justify-content:space-between}.tn button{min-width:38px}}
+</style>
+<section class="w tr r" id="trailers" data-on="home" aria-label="Trailers"><div class="tv" id="tv"><video muted playsinline preload="none"></video><div class="tc"><button type="button" id="ts">Unmute</button><button type="button" id="tp">Pause</button></div><div class="tb"><i></i></div></div>
+<div class="ti"><div><small id="tk"></small><h2 id="tt"></h2></div><a class="btn" id="tl" href="#films"><i></i>View film</a><div class="tn" id="tn" role="group" aria-label="Choose a trailer"></div></div></section>
 <div class="w ph" data-on="films"><h1 class="r">Films</h1><nav class="jump r" aria-label="Film categories"><a href="#football">Football</a><a href="#documentaries">Documentaries</a><a href="#podcasts">Podcasts</a><a href="#drone">Drone</a><a href="#more">More work</a><a href="#snowboard">Snowboarding</a></nav></div>
 <section class="sec w" id="p-films" data-on="home films" style="padding-top:60px"><div class="films" id="f1"></div></section>
 <section class="sec w" id="football" data-on="home films"><div class="hd r"><h2>Football</h2><p style="margin:0;color:var(--sand)">For the Hellenic Football Federation</p></div><div class="films" style="--m:340px" id="f3"></div></section>
@@ -216,6 +234,23 @@ header nav a[aria-current]:not(.btn){background-size:100% 2px}.mm a[aria-current
 <section class="sec" id="p-bts" data-on="home bts">
 <div class="w"><figure class="lead r"><img data-p src="img/bt-d1.jpg" alt="George in profile, leaning in to his camera at dusk"><h2>Behind the scenes</h2></figure>
 <div class="tabs r" id="bt" role="group" aria-label="Behind the scenes" style="margin:26px 0"></div><div class="wall" id="bw"></div></div></section>
+<style>
+.pcontact .cta{display:none}
+.tch{padding-top:clamp(40px,6vw,84px);padding-bottom:clamp(90px,10vw,140px)}
+.tch h1{font-size:clamp(30px,7vw,92px);margin-bottom:clamp(40px,5vw,72px)}
+.tg{display:grid;gap:60px clamp(40px,6vw,100px)}
+.tw{display:grid;gap:0 30px;align-content:start}
+.tw div{border-top:1px solid #ffffff4d;padding:24px 0 44px}
+.tw h2{font:inherit;font-size:14px;font-stretch:100%;text-transform:uppercase;color:var(--a);margin:0 0 12px;letter-spacing:0}
+.tw a,.tw span{display:block;width:fit-content;max-width:100%;padding:6px 0;font-size:clamp(17px,1.5vw,21px);text-decoration:none;color:var(--ink);overflow-wrap:anywhere;transition:color .25s,translate .3s}.tw a:hover{color:var(--a);translate:6px 0}
+.tm{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start}
+.tm figure{margin:0}.tm img{display:block;width:100%;border-radius:18px;object-fit:cover}.tm figcaption{margin-top:12px;font-size:14px;color:var(--sand)}
+.tm .a{grid-row:span 2}.tm .a img{aspect-ratio:4/5;object-position:50% 45%}.tm .b img{aspect-ratio:3/4;object-position:50% 30%}.tm .c img{aspect-ratio:3/2;object-position:38% 40%}
+@media(min-width:560px){.tw{grid-template-columns:1fr 1fr}.tw .f{grid-column:1/-1}.tw .f a{font-size:clamp(20px,2vw,28px)}.tw .s{grid-area:2/2/4}}
+@media(min-width:1000px){.tg{grid-template-columns:1.1fr 1fr}.tm{margin-top:-60px}}
+</style>
+<section class="w tch" data-on="contact" hidden><h1 class="r">Get in touch</h1><div class="tg"><div class="tw r"><div class="f"><h2>Inquiries</h2><a href="mailto:kre8tivefilmstudio@gmail.com">kre8tivefilmstudio@gmail.com</a></div><div><h2>Phone</h2><a href="tel:+306974203701">+30 6974 203701</a></div><div><h2>Location</h2><span>Thessaloniki, Greece</span></div><div class="s"><h2>Socials</h2><a href="https://www.instagram.com/kre8tivefilmstudio/">Instagram</a><a href="https://www.youtube.com/@georgekalogiannidis">YouTube</a><a href="https://www.facebook.com/profile.php?id=100000326287497">Facebook</a></div></div>
+<div class="tm"><figure class="a r"><img src="img/bt-a11.jpg" alt="Camera rig at the edge of the pitch during a night match"><figcaption>Always close to the action</figcaption></figure><figure class="b r" style="--w:.12s"><img src="img/bt-e1.jpg" alt="George filming on the touchline at night"><figcaption>On the touchline</figcaption></figure><figure class="c r" style="--w:.24s"><img src="img/bt-d1.jpg" alt="George leaning in to his camera"><figcaption>Every frame checked</figcaption></figure></div></div></section>
 <div class="w nums" data-on="home about"><div class="r"><b data-n="21">21</b><span>films on YouTube</span></div><div class="r" style="--w:.12s"><b data-n="7">7</b><span>sports filmed</span></div><div class="r" style="--w:.24s"><b data-n="4">4</b><span>years editing</span></div></div>
 </main>
 
@@ -233,6 +268,7 @@ header nav a[aria-current]:not(.btn){background-size:100% 2px}.mm a[aria-current
 .vid .play{left:50%;top:50%;width:92px;height:92px;margin:-46px}
 .vid .play:after{left:38px;top:32px;border-width:14px 0 14px 22px}
 .vid em{position:absolute;z-index:4;inset:auto 0 0;padding:60px 20px 20px;font-style:normal;font-size:15px;background:linear-gradient(transparent,#000c)}
+.fh>.oy{margin:30px 0 0;text-align:center}
 .row{overflow:hidden;padding:clamp(56px,7vw,96px) 0}
 .row div{display:flex;gap:20px;width:max-content;animation:mq var(--s,60s) linear infinite}
 .row:hover div{animation-play-state:paused}
@@ -252,14 +288,14 @@ header nav a[aria-current]:not(.btn){background-size:100% 2px}.mm a[aria-current
 .cta h2{font-size:clamp(25px,6vw,82px)}
 .cta .acts{margin-top:52px;align-items:center;gap:18px 30px}
 .ct{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;margin:56px 0 0;font-size:17px;color:var(--sand)}
-.pcontact .cta{min-height:calc(100svh - 90px);display:grid;align-content:center;padding-block:60px 90px}
+
 footer{background:#101010;padding:44px 0 110px;color:var(--sand);font-size:15px}
 footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
 footer .fl{align-items:center;justify-content:flex-start;gap:26px;margin-bottom:34px}.fl img{height:84px}.fl img+img{height:26px}
 footer a{margin-right:26px;display:inline-block;padding:6px 0}
 </style>
 <section class="cta" id="p-contact"><h2 class="r">Let's film<br>your next event</h2>
-<div class="acts r" style="--w:.2s"><a class="btn" href="mailto:kre8tivefilmstudio@gmail.com"><i></i>Get in touch</a><a href="mailto:kre8tivefilmstudio@gmail.com">kre8tivefilmstudio@gmail.com</a></div><p class="ct" data-on="contact" hidden><a href="tel:+306974203701">+30 6974 203701</a><a href="https://www.instagram.com/kre8tivefilmstudio/">@kre8tivefilmstudio</a><span>Based in Thessaloniki, Greece</span></p></section>
+<div class="acts r" style="--w:.2s"><a class="btn" href="mailto:kre8tivefilmstudio@gmail.com"><i></i>Get in touch</a><a href="mailto:kre8tivefilmstudio@gmail.com">kre8tivefilmstudio@gmail.com</a></div></section>
 <footer><div class="w fl"><img src="img/logo.png" alt=""><img src="img/logo-word.svg" alt="Kre8tive"></div><div class="w"><span>Kre8tive Films, Thessaloniki. <a style="margin:0" href="tel:+306974203701">+30 6974 203701</a></span><span><a href="https://www.instagram.com/kre8tivefilmstudio/">Instagram</a><a href="https://www.youtube.com/@georgekalogiannidis">YouTube</a><a href="https://www.facebook.com/profile.php?id=100000326287497">Facebook</a></span></div></footer>
 
 <script>
@@ -369,29 +405,42 @@ const mv=()=>document.body.classList.toggle('mv',scrollY>260);addEventListener('
 const px=$('[data-p]');let tk;addEventListener('scroll',()=>{tk||=requestAnimationFrame(()=>{tk=0;if(still.matches)return;const b=px.parentNode.getBoundingClientRect();px.style.transform=`translateY(${Math.max(-1,Math.min(1,(b.top+b.height/2-innerHeight/2)/innerHeight))*-5}%)`})},{passive:true});
 const film=$('#film');
 // every tab is a page of its own; football, documentaries and snowboard are parts of the films page
-const PAGE={'':'home',top:'home',work:'home',films:'films',football:'films',documentaries:'films',snowboard:'films',podcasts:'films',drone:'films',more:'films',reels:'reels',photo:'photo',graphics:'graphics',bts:'bts',about:'about',contact:'contact'},
+const PAGE={'':'home',top:'home',work:'home',trailers:'home',films:'films',football:'films',documentaries:'films',snowboard:'films',podcasts:'films',drone:'films',more:'films',reels:'reels',photo:'photo',graphics:'graphics',bts:'bts',about:'about',contact:'contact'},
   NAME={home:'',films:'Films',reels:'Reels',photo:'Photography',graphics:'Graphics',bts:'Behind the scenes',about:'About',contact:'Contact'},TITLE=document.title;
 let page='',back={p:'',y:0};
 function view(){const id=location.hash.slice(1),on=location.hash.startsWith('#film-'),i=on?FILMS.findIndex(f=>'#film-'+f.id===location.hash):-1,b=document.body,was=b.classList.contains('on');
-  if(i<0){const p=PAGE[id]||'home',sub=['work','football','documentaries','snowboard','podcasts','drone','more'].includes(id);b.classList.remove('on');film.innerHTML='';
+  if(i<0){const p=PAGE[id]||'home',sub=['work','trailers','football','documentaries','snowboard','podcasts','drone','more'].includes(id);b.classList.remove('on');film.innerHTML='';
     if(p!==page||was){page=p;$$('[data-on]').forEach(e=>e.hidden=!e.dataset.on.split(' ').includes(p));
       b.classList.toggle('pg',p!=='home');b.classList.toggle('pcontact',p==='contact');
       document.title=(NAME[p]?NAME[p]+' | ':'')+TITLE;
       $$('header a').forEach(a=>['#'+p,sub&&'#'+id].includes(a.getAttribute('href'))&&p!=='home'?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
       const h=$('#home');h.classList.remove('go');void h.offsetWidth;h.classList.add('go')}
-    if(sub)document.getElementById(id).scrollIntoView({behavior:id==='work'?'smooth':'instant'});
+    if(sub)document.getElementById(id).scrollIntoView({behavior:id==='work'||id==='trailers'?'smooth':'instant'});
     else scrollTo({top:was&&back.p===p?back.y:0,behavior:'instant'});return}
   const f=FILMS[i],n=FILMS[(i+1)%FILMS.length],h=f.st.map(s=>`<img src="img/${s}" alt="">`).join('');
   film.innerHTML=`<div class="w fh"><a class="back" href="#films">All films</a><p>${f.k}</p><h1><a class="yt" href="${yt(f.v)}">${f.t}</a></h1>
 <dl class="info"><dt>${f.r||'Director'}</dt><dd>George Kalogiannidis</dd>${f.c?`<dt>Client</dt><dd>${f.c}</dd>`:''}<dt>Year</dt><dd>${f.y}</dd></dl>
-${EMBED?'<div class="vid" id="vid"></div>':`<a class="vid" href="${yt(f.v)}"><img src="img/${f.p}.jpg" alt=""><span class="play"></span><em>Plays right here on the live site. In this preview it opens on YouTube.</em></a>`}</div>
+${EMBED?'<div class="vid" id="vid"></div>':`<a class="vid" href="${yt(f.v)}"><img src="img/${f.p}.jpg" alt=""><span class="play"></span><em>Plays right here on the live site. In this preview it opens on YouTube.</em></a>`}
+<p class="oy"><a class="btn" href="${yt(f.v)}" target="_blank" rel="noopener"><i></i>Watch on YouTube</a></p></div>
 ${h?`<div class="row" role="img" aria-label="Stills from ${f.t}"><div style="--s:${f.st.length*7}s">${h+h}${h+h}</div></div>`:'<div style="height:70px"></div>'}
 <section class="w shoot"><div><h2>${f.h||'The shoot'}</h2><p>${f.line}</p></div><dl class="spec">${f.s.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section>
 <div class="w hd"><h2>Next film</h2></div><div class="w films" style="--m:100%"><article><a class="th" style="aspect-ratio:21/9" href="#film-${n.id}" aria-label="Watch ${n.t}"><img src="img/${n.p}.jpg" alt=""><span class="play"></span></a><div class="cap"><h3>${n.t}</h3><p>${n.sub}</p></div></article></div>`;
   film.querySelectorAll('.row img').forEach((m,k)=>m.onclick=()=>zoom(f.st,k%f.st.length,f.t));
   if(EMBED)$('#vid').append(frame(f.v));
-  $$('.ct').forEach(e=>e.hidden=true);b.classList.remove('pcontact');b.classList.add('on');$$('header a').forEach(x=>x.getAttribute('href')==='#films'?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));document.title=f.t+' | '+TITLE;scrollTo({top:0,behavior:'instant'})}
+  b.classList.remove('pcontact');b.classList.add('on');$$('header a').forEach(x=>x.getAttribute('href')==='#films'?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));document.title=f.t+' | '+TITLE;scrollTo({top:0,behavior:'instant'})}
 document.addEventListener('click',e=>{if(e.target.closest('a[href^="#film-"]')&&!document.body.classList.contains('on'))back={p:page,y:scrollY}});
+// six short trailers, one player: starts muted when it comes into view, moves on by itself
+{const T=[['karting','Karting','karting'],['gymnastics','Gymnastics','gymnastics'],['running','Running','road'],['pigadia','3-5 Pigadia','grooming'],['vermio','Vermio','vermio-drone'],['nymfaio','Nymfaio','nymfaio']],
+  box=$('#tv'),v=$('#tv video'),bar=$('.tb i'),two=n=>String(n+1).padStart(2,'0');let at=0,vis=false,hold=still.matches,loaded=-1;
+  $('#tn').innerHTML='<button type="button" class="ar" aria-label="Previous trailer"></button>'+T.map((t,i)=>`<button type="button" data-i="${i}" aria-label="${t[1]}">${two(i)}</button>`).join('')+'<button type="button" class="ar" aria-label="Next trailer"></button>';
+  const lab=()=>{$('#tp').textContent=hold?'Play':'Pause';$('#ts').textContent=v.muted?'Unmute':'Mute'},
+  run=()=>{if(vis&&!hold){if(loaded!==at){v.src=`vid/${T[at][0]}.mp4`;loaded=at}v.play().catch(()=>{})}else v.pause()},
+  go=i=>{at=(i+T.length)%T.length;box.classList.add('sw');bar.style.transform='scaleX(0)';v.pause();setTimeout(()=>{v.poster=`vid/${T[at][0]}.jpg`;if(loaded>-1){v.removeAttribute('src');v.load();loaded=-1}run();box.classList.remove('sw')},still.matches?0:260);
+    $('#tk').textContent=two(at)+' / '+two(T.length-1);$('#tt').textContent=T[at][1];$('#tl').href='#film-'+T[at][2];$$('#tn [data-i]').forEach((b,k)=>b.setAttribute('aria-pressed',k===at))};
+  $('#tn').onclick=e=>{const b=e.target.closest('button');if(!b)return;go(b.dataset.i?+b.dataset.i:at+(b.previousElementSibling?1:-1))};
+  $('#tp').onclick=()=>{hold=!hold;lab();run()};$('#ts').onclick=()=>{v.muted=!v.muted;if(hold)hold=false;lab();run()};
+  v.onended=()=>go(at+1);v.ontimeupdate=()=>{if(v.duration)bar.style.transform=`scaleX(${v.currentTime/v.duration})`};
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;run()},{threshold:.35}).observe(box);lab();go(0)}
 history.scrollRestoration='manual';addEventListener('hashchange',view);view();
 
 }
