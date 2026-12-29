@@ -1,51 +1,400 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/KalSiteLogo.png" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no"
-    />
+<head>
+<meta charset="utf-8">
+<title>Kre8tive Films</title>
+<meta name="description" content="Sports films and brand stories by George Kalogiannidis, videographer in Thessaloniki.">
+<meta property="og:title" content="Kre8tive Films"><meta property="og:type" content="website"><meta property="og:description" content="Sports films and brand stories. Shot courtside, trackside and on the mountain."><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://kre8tivefilms.com/"><meta property="og:image" content="https://kre8tivefilms.com/img/share.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Space+Grotesk:wght@400;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<!-- picture shown when the link is shared: img/share.jpg -->
+<style>
+:root{--ink:#f3f1ed;--sand:#cbc7c0;--dim:#a5a19a;--line:#ffffff24;--a:#d6eef9;--c:#2b414e;--d:#111b21;--p:#f3fbff;--q:#b4d3e1;--t:#0d1418}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:84px}
+body{margin:0;color-scheme:dark;background:#1a1a1a;color:var(--ink);font:16px/1.6 "DM Mono",ui-monospace,monospace;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:0 28px;border-radius:99px;text-decoration:none;font:500 16px/1.2 "DM Mono",monospace;color:var(--t);background:linear-gradient(100deg,var(--p),var(--q) 55%,var(--p)) 0 0/220% 100%;box-shadow:0 10px 30px -8px color-mix(in srgb,var(--a) 50%,transparent);transition:background-position .7s,transform .35s,box-shadow .35s}
+.btn i{width:22px;height:2px;background:currentColor;position:relative;transition:width .35s}
+.btn i:after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
+.btn:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 16px 46px -6px color-mix(in srgb,var(--a) 70%,transparent)}.btn:hover i{width:40px}
+.btn.o{color:var(--ink);background:#0f0f0fb0;box-shadow:inset 0 0 0 1px #85817a}.btn.o:hover{box-shadow:inset 0 0 0 1px var(--a)}
+.js .r{opacity:0;transform:translateY(70px);transition:opacity .9s var(--w,0s),transform 1.1s cubic-bezier(.16,1,.3,1) var(--w,0s)}
+.js .r.in{opacity:1;transform:none}
+.sec{padding-top:clamp(96px,11vw,150px)}
+.hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 40px;margin-bottom:36px}
+.hd h2{font-size:clamp(28px,4.2vw,54px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
 
-    <link rel="preload" as="script" href="data:text/javascript;base64,aW1wb3J0ICIuL2Fzc2V0cy9tYWluLmNzcyI7CmltcG9ydCB7IGlzTW9iaWxlVXNlIH0gZnJvbSAiLi91dGlscy91dGlscyI7CgppbXBvcnQgeyBjcmVhdGVBcHAgfSBmcm9tICJ2dWUiOwppbXBvcnQgeyBjcmVhdGVQaW5pYSB9IGZyb20gInBpbmlhIjsKCmltcG9ydCBBcHAgZnJvbSAiLi9BcHAudnVlIjsKaW1wb3J0IHJvdXRlciBmcm9tICIuL3JvdXRlciI7CgppbXBvcnQgeyBsaWJyYXJ5IH0gZnJvbSAiQGZvcnRhd2Vzb21lL2ZvbnRhd2Vzb21lLXN2Zy1jb3JlIjsKaW1wb3J0IHsKICBmYUFycm93TGVmdCwKICBmYUFycm93UmlnaHQsCiAgZmFWb2x1bWVVcCwKICBmYVZvbHVtZU11dGUsCiAgZmFQbGF5LAogIGZhUGF1c2UsCiAgZmFDbG9zZSwKICBmYUNhcmV0TGVmdCwKICBmYUNhcmV0UmlnaHQsCiAgZmFDaGV2cm9uTGVmdCwKICBmYUNoZXZyb25SaWdodCwKICBmYUNoZXZyb25Eb3duLAogIGZhTG9jYXRpb25Eb3QsCiAgZmFYbWFyaywKICBmYVRyaWFuZ2xlRXhjbGFtYXRpb24sCiAgZmFDaXJjbGVDaGVjaywKfSBmcm9tICJAZm9ydGF3ZXNvbWUvZnJlZS1zb2xpZC1zdmctaWNvbnMiOwppbXBvcnQgeyBGb250QXdlc29tZUljb24gfSBmcm9tICJAZm9ydGF3ZXNvbWUvdnVlLWZvbnRhd2Vzb21lIjsKbGlicmFyeS5hZGQoCiAgZmFBcnJvd0xlZnQsCiAgZmFBcnJvd1JpZ2h0LAogIGZhVm9sdW1lVXAsCiAgZmFWb2x1bWVNdXRlLAogIGZhUGxheSwKICBmYVBhdXNlLAogIGZhQ2xvc2UsCiAgZmFDYXJldExlZnQsCiAgZmFDYXJldFJpZ2h0LAogIGZhQ2hldnJvbkxlZnQsCiAgZmFDaGV2cm9uUmlnaHQsCiAgZmFDaGV2cm9uRG93biwKICBmYUxvY2F0aW9uRG90LAogIGZhWG1hcmssCiAgZmFUcmlhbmdsZUV4Y2xhbWF0aW9uLAogIGZhQ2lyY2xlQ2hlY2ssCik7Cgpjb25zdCBhcHAgPSBjcmVhdGVBcHAoQXBwKTsKCmFwcC5wcm92aWRlKCJpc01vYmlsZSIsIGlzTW9iaWxlVXNlKCkpOwphcHAudXNlKGNyZWF0ZVBpbmlhKCkpOwphcHAudXNlKHJvdXRlcik7CgphcHAuY29tcG9uZW50KCJmb250LWF3ZXNvbWUtaWNvbiIsIEZvbnRBd2Vzb21lSWNvbik7CgovLyBJZiBHSCBQYWdlcyA0MDQgcmVkaXJlY3RlZCB1cyBoZXJlLCByZXN0b3JlIHRoZSBvcmlnaW5hbCBwYXRoIHNhdmVkIGluIHNlc3Npb25TdG9yYWdlCmNvbnN0IHNhdmVkID0gc2Vzc2lvblN0b3JhZ2UuZ2V0SXRlbSgiZ2gtNDA0LXJlZGlyZWN0Iik7CmlmIChzYXZlZCkgewogIC8vIHJlbW92ZSB0aGUgc2F2ZWQgdmFsdWUgaW1tZWRpYXRlbHkgdG8gYXZvaWQgbG9vcHMKICBzZXNzaW9uU3RvcmFnZS5yZW1vdmVJdGVtKCJnaC00MDQtcmVkaXJlY3QiKTsKICAvLyB3YWl0IGZvciB0aGUgcm91dGVyIHRvIGJlIHJlYWR5LCB0aGVuIG5hdmlnYXRlIHRvIHRoZSBzYXZlZCBwYXRoCiAgcm91dGVyLmlzUmVhZHkoKS50aGVuKCgpID0+IHsKICAgIC8vIGVuc3VyZSB0aGUgc2F2ZWQgcGF0aCBpcyByZXNvbHZlZCB1bmRlciB0aGUgYXBwIGJhc2UgKGltcG9ydC5tZXRhLmVudi5CQVNFX1VSTCkKICAgIHRyeSB7CiAgICAgIGNvbnN0IGJhc2UgPSBpbXBvcnQubWV0YS5lbnYuQkFTRV9VUkwgfHwgIi8iOwogICAgICBsZXQgdGFyZ2V0ID0gc2F2ZWQ7CiAgICAgIGlmICghc2F2ZWQuc3RhcnRzV2l0aChiYXNlKSkgewogICAgICAgIGNvbnN0IGIgPSBiYXNlLnJlcGxhY2UoL1wvJC8sICIiKTsKICAgICAgICBjb25zdCBzID0gc2F2ZWQucmVwbGFjZSgvXlwvLywgIiIpOwogICAgICAgIHRhcmdldCA9IGIgKyAiLyIgKyBzOwogICAgICB9CiAgICAgIHJvdXRlci5yZXBsYWNlKHRhcmdldCkuY2F0Y2goKCkgPT4ge30pOwogICAgfSBjYXRjaCAoZSkgewogICAgICByb3V0ZXIucmVwbGFjZShzYXZlZCkuY2F0Y2goKCkgPT4ge30pOwogICAgfQogICAgYXBwLm1vdW50KCIjYXBwIik7CiAgfSk7Cn0gZWxzZSB7CiAgLy8gbm9ybWFsIG1vdW50CiAgcm91dGVyLmlzUmVhZHkoKS50aGVuKCgpID0+IGFwcC5tb3VudCgiI2FwcCIpKTsKfQo=" />
-    <link
-      rel="preload"
-      as="style"
-      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.5/dist/tailwind.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.5/dist/tailwind.min.css"
-      media="print"
-      onload="this.media = 'all'"
-    />
+<style>
+.grain{position:fixed;inset:-100px;z-index:5;pointer-events:none;opacity:.03;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .9s steps(1) infinite}
+@keyframes gr{0%{transform:none}25%{transform:translate(-40px,30px)}50%{transform:translate(35px,-45px)}75%{transform:translate(-20px,-30px)}}
+.bg{position:fixed;inset:0;z-index:-2;background:#1a1a1a url(img/tx-film.jpg) 50%/cover}
+.news{background:linear-gradient(90deg,var(--d),var(--c),var(--d));text-align:center;padding:11px 20px;font-size:15px}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding-block:14px;position:sticky;top:0;z-index:8}
+header:before{content:"";position:absolute;inset:0 -50vw -14px;z-index:-1;background:linear-gradient(#161616 40%,#161616f0 74%,transparent)}
+header img{height:58px}
+/* the old mark at the very top, the new wordmark once the page moves or a film is open */
+.lg{display:grid;place-items:center;width:clamp(92px,16vw,196px);height:58px}
+.lg img{grid-area:1/1;transition:opacity .45s,transform .6s cubic-bezier(.16,1,.3,1)}
+.lg img+img{width:100%;height:auto;opacity:0;transform:translateY(14px)}
+.mv .lg img,.on .lg img{opacity:0;transform:translateY(-14px) scale(.8)}.mv .lg img+img,.on .lg img+img{opacity:1;transform:none}
+header nav{display:flex;align-items:center;gap:clamp(12px,2vw,26px);font-size:15px}
+header nav:last-child{justify-content:flex-end}
+header nav a:not(.btn){text-decoration:none;padding:11px 0;background:linear-gradient(var(--a),var(--a)) 0 82%/0 2px no-repeat;transition:background-size .35s}
+header nav a:not(.btn):hover{background-size:100% 2px}
+header .btn{min-height:46px;padding:0 22px;font-size:15px;white-space:nowrap}
+header .mm{display:none}
+@media(max-width:1239px){header .btn{display:none!important}}
+@media(max-width:940px){header .x,header .btn{display:none!important}
+header .mm{display:block}.mm summary{list-style:none;cursor:pointer;padding:11px 14px 11px 0}.mm summary::-webkit-details-marker{display:none}.mm[open] summary{font-size:0}.mm[open] summary:after{content:'Close';font-size:14px}
+.mm div{position:absolute;left:0;right:0;top:100%;display:grid;padding:6px 20px 24px;background:#141414;box-shadow:0 24px 40px #000a;max-height:calc(100svh - 80px);overflow:auto}
+header nav .mm a.in:not(.btn){font-size:16px;padding:9px 0 9px 22px;color:var(--sand)}
+header nav .mm a:not(.btn,.in){font-size:21px;padding:13px 0;border-bottom:1px solid var(--line)}header nav .mm a:not(.btn){background:none}}
+.hero{text-align:center;min-height:max(540px,calc(100svh - 134px));display:grid;grid-template-rows:1fr auto;justify-items:center;padding:20px 0 26px;font-family:"Space Grotesk",sans-serif}
+@media(max-width:760px){.hero{min-height:max(500px,calc(100svh - 184px))}}
+.lock{align-self:center;padding-block:26px}
+.lock h1{line-height:0;letter-spacing:0}
+.lock h1 img{width:clamp(268px,33vw,470px);height:auto;margin:auto;filter:drop-shadow(0 0 3px #ffffff80) drop-shadow(0 0 14px #ffffff59);animation:gl 5s ease-in-out infinite alternate}
+@keyframes gl{to{filter:drop-shadow(0 0 5px #ffffffb3) drop-shadow(0 0 26px #ffffff80)}}
+.beam{position:relative;height:2px;width:min(520px,78vw);margin:20px auto 18px;background:linear-gradient(90deg,transparent,var(--a) 50%,transparent)}
+.js .beam{scale:0 1;transition:scale 1.2s .45s cubic-bezier(.7,0,.1,1)}.js .beam.in{scale:1}
+.beam:after{content:"";position:absolute;top:-1px;left:0;width:90px;height:4px;border-radius:4px;background:linear-gradient(90deg,transparent,#fff);animation:bm 4.5s 1.6s cubic-bezier(.6,0,.3,1) infinite both}
+@keyframes bm{0%{transform:none;opacity:0}12%{opacity:1}40%,100%{transform:translateX(min(430px,60vw));opacity:0}}
+.lock .sub{margin:0;font-size:clamp(16px,1.6vw,21px);line-height:1.42;text-transform:uppercase;color:#c4c1bb}
+.lock .say{margin:18px auto 0;max-width:40ch;font-size:clamp(16px,1.35vw,18px);line-height:1.5}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:34px}
+.ex{display:grid;justify-items:center;gap:18px;padding:12px 24px 18px;text-decoration:none;font-size:18px;letter-spacing:.12em;text-transform:uppercase}
+.ex i{width:2px;height:18px;background:#fff;position:relative;animation:ex 1.8s ease-in-out infinite}
+.ex i:after{content:"";position:absolute;left:-5px;top:18px;width:10px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+@keyframes ex{50%{transform:translateY(8px)}}
+</style>
+<div class="bg" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<div class="news">New film: behind the scenes, PAOK v Bosna. <a href="#film-paok">Watch now</a></div>
+<header class="w">
+<nav aria-label="Work"><details class="mm"><summary>Menu</summary><div><a href="#films">Films</a><a class="in" href="#documentaries">Documentaries</a><a class="in" href="#podcasts">Podcasts</a><a class="in" href="#drone">Drone</a><a class="in" href="#snowboard">Snowboarding</a><a href="#about">About</a><a href="#reels">Reels</a><a href="#bts">BTS</a><a href="#photo">Photography</a><a href="#graphics">Graphics</a><a href="#contact">Contact</a></div></details><a class="x" href="#films">Films</a><a class="x" href="#about">About</a><a class="x" href="#reels">Reels</a><a class="x" href="#bts">BTS</a></nav>
+<a class="lg" href="#top" aria-label="Kre8tive Films"><img src="img/logo.png" alt=""><img src="img/logo-word.svg" alt=""></a>
+<nav aria-label="More"><a class="x" href="#photo">Photography</a><a class="x" href="#graphics">Graphics</a><a href="#contact">Contact</a><a class="btn" href="#contact"><i></i>Work with us</a></nav>
+</header>
+<main id="home">
+<section class="hero w" id="top" data-on="home">
+<div class="lock"><h1 class="r"><img src="img/logo-full.svg" alt="Kre8tive Films" width="966" height="160"></h1>
+<div class="beam" aria-hidden="true"></div>
+<p class="sub r" style="--w:.15s">Visual direction &amp; production<br>Founded by George Kalogiannidis</p>
+<p class="say r" style="--w:.35s">Sports films and brand stories. Shot courtside, trackside and on the mountain.</p>
+<div class="acts r" style="--w:.5s"><a class="btn" href="#films"><i></i>Discover more films</a><a class="btn o" href="#contact">Work with us</a></div></div>
+<a class="ex" href="#work">Explore<i aria-hidden="true"></i></a>
+</section>
 
-    <title>Kre8tivefilms</title>
+<style>
+.mq{overflow:hidden;padding:26px 0 30px;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.mq>div{display:flex;width:max-content;animation:mq 34s linear infinite}
+.mq span{padding-right:72px;font:800 21px/1.4 Archivo,sans-serif;font-stretch:125%;color:var(--sand);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.duo{display:grid;gap:60px 26px}
+@media(min-width:941px){.duo{grid-template-columns:1fr calc((200% - 26px)/3)}.duo h2{font-size:clamp(24px,2.75vw,42px)}}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--m,480px)),1fr));gap:46px 26px}
+.th{position:relative;isolation:isolate;display:block;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#222;box-shadow:0 30px 60px -36px #000}
+.th img{width:100%;height:100%;object-fit:cover;transition:scale 1s cubic-bezier(.16,1,.3,1)}
+.th:hover img{scale:1.04}
+.th:after{content:"";position:absolute;inset:0;z-index:3;border-radius:22px;box-shadow:inset 0 0 0 1px #ffffff26;transition:box-shadow .35s;pointer-events:none}
+.th:hover:after{box-shadow:inset 0 0 0 3px var(--a)}
+.th iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;z-index:2}
+.play{position:absolute;z-index:4;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#0c0c0cb8;transition:.3s}
+.play:after{content:"";position:absolute;left:21px;top:17px;border:solid transparent;border-width:10px 0 10px 16px;border-left-color:#fff}
+#f2 .play,#f3 .play,#f4 .play,.duo .play{width:42px;height:42px;right:14px;bottom:14px}#f2 .play:after,#f3 .play:after,#f4 .play:after,.duo .play:after{left:16px;top:13px;border-width:8px 0 8px 13px}
+a:hover>.play{background:var(--p)}a:hover>.play:after{border-left-color:var(--t)}
+.cap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px;margin-top:18px}
+.cap h3{font-size:clamp(19px,1.9vw,26px)}
+.cap p{margin:0;color:var(--sand)}
+.yt{text-decoration:none;transition:color .3s}.yt:after{content:"";display:inline-block;width:.42em;height:.42em;margin:0 0 .22em .4em;border:solid;border-width:2px 2px 0 0;opacity:.75}
+.yt:hover{color:var(--a)}
+.slot{display:grid;place-content:center;text-align:center;color:var(--sand);border:1px dashed #ffffff55;background:#ffffff08;box-shadow:none}
+.slot:after{display:none}
+.pic{display:block;border:0}.pic img{object-position:50% 42%}.pic b{position:absolute;left:16px;bottom:16px;padding:7px 14px;border-radius:99px;background:#0c0c0cc9;font-weight:500;font-size:15px;color:var(--ink)}
+</style>
+<div class="mq r" id="work" data-on="home" style="--w:.6s"><div id="mq"></div></div>
+<div class="w ph" data-on="films"><h1 class="r">Films</h1><nav class="jump r" aria-label="Film categories"><a href="#football">Football</a><a href="#documentaries">Documentaries</a><a href="#podcasts">Podcasts</a><a href="#drone">Drone</a><a href="#more">More work</a><a href="#snowboard">Snowboarding</a></nav></div>
+<section class="sec w" id="p-films" data-on="home films" style="padding-top:60px"><div class="films" id="f1"></div></section>
+<section class="sec w" id="football" data-on="home films"><div class="hd r"><h2>Football</h2><p style="margin:0;color:var(--sand)">For the Hellenic Football Federation</p></div><div class="films" style="--m:340px" id="f3"></div></section>
+<section class="sec w duo" id="documentaries" data-on="home films"><div><div class="hd r"><h2>Documentaries</h2></div><div class="films" style="--m:300px" id="f5"></div></div><div><div class="hd r"><h2>Agrimac Graecus</h2></div><div class="films" style="--m:300px" id="f6"></div></div></section>
+<section class="sec w" id="podcasts" data-on="home films"><div class="hd r"><h2>Podcasts</h2><div class="tabs" id="ot" role="group" aria-label="Podcast shows"></div></div><div class="films" style="--m:340px" id="f8"></div></section>
+<section class="sec w" id="drone" data-on="home films"><div class="hd r"><h2>Drone</h2></div><div class="films" style="--m:480px" id="f7"></div></section>
+<section class="sec w" id="more" data-on="home films"><div class="hd r"><h2>More work</h2></div><div class="films" style="--m:340px" id="f2"></div></section>
+<section class="sec w" id="snowboard" data-on="home films"><div class="hd r"><h2>Snowboarding</h2><p style="margin:0;color:var(--sand)">My hobby. Filmed for fun, off the clock</p></div><div class="films" style="--m:340px" id="f4"></div></section>
 
-    <noscript>
-      <style>body{background:#fff;display:block;padding:20px;text-align:center}#app{display:none}</style>
-    </noscript>
+<style>
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(190px,21vw,270px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,calc((100vw - 1240px)/2)) 22px;scrollbar-color:#666 transparent}
+.reel{isolation:isolate;scroll-snap-align:center;position:relative;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;text-decoration:none;background:#222}
+.reel img{width:100%;height:100%;object-fit:cover;transition:scale .9s cubic-bezier(.16,1,.3,1)}.reel:hover img{scale:1.05}
+.reel b{position:absolute;inset:auto 0 0;padding:70px 18px 18px;font-weight:500;background:linear-gradient(transparent,#0c0c0ce0)}
+.reel .play{right:auto;left:16px;top:16px;width:46px;height:46px}.reel .play:after{left:18px;top:14px;border-width:9px 0 9px 14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:500 15px "DM Mono",monospace;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid #77736c;background:#0f0f0f80;color:var(--ink);cursor:pointer;transition:.25s}
+.tabs button:hover{border-color:var(--a)}
+.tabs button[aria-pressed=true]{background:var(--p);border-color:var(--p);color:var(--t)}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{display:block;padding:0;border:0;background:#222;border-radius:16px;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in;animation:pop .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(min(var(--i),12)*50ms)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:scale .8s cubic-bezier(.16,1,.3,1)}.tile:hover img{scale:1.05}
+.r45 .tile{aspect-ratio:4/5}.r34 .tile{aspect-ratio:3/4}.r11 .tile{aspect-ratio:1}.r11 img{object-position:50% 22%}
+@media(max-width:760px){.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+#lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0c0c0cf2;color:var(--ink);overflow:hidden}
+#lb[open]{display:grid;place-content:center;justify-items:center;gap:18px;animation:go .3s}#lb::backdrop{background:#0c0c0c}
+#lb figure{margin:0;width:min(1120px,100vw - 40px);height:min(76dvh,760px);touch-action:pan-y pinch-zoom}
+#lb figure img{width:100%;height:100%;object-fit:contain}
+#lb p{margin:0;color:var(--sand);font-size:15px}
+#lb button{position:absolute;width:54px;height:54px;border-radius:50%;border:1px solid #77736c;background:#0c0c0cb8;color:var(--ink);cursor:pointer;z-index:2;transition:.25s}#lb button:hover{background:var(--p);color:var(--t)}
+#lb button:before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;border:solid;border-width:2px 2px 0 0}
+#lb .pv{left:20px;top:calc(50% - 27px)}#lb .pv:before{margin:-6px -4px;transform:rotate(-135deg)}
+#lb .nx{right:20px;top:calc(50% - 27px)}#lb .nx:before{margin:-6px -9px;transform:rotate(45deg)}
+#lb .xx{right:20px;top:20px}#lb .xx:before,#lb .xx:after{content:"";position:absolute;left:50%;top:50%;width:20px;height:2px;margin:-1px -10px;border:0;background:currentColor;transform:rotate(45deg)}#lb .xx:after{transform:rotate(-45deg)}
+@media(max-width:760px){#lb .pv,#lb .nx{top:auto;bottom:24px}#lb figure{height:68dvh}}
+html:has(#lb[open]){overflow:hidden}.row img{cursor:zoom-in}
+.reel small{display:block;font-size:14px;font-weight:400;color:var(--sand);margin-top:2px}
+@keyframes pop{from{opacity:0;transform:translateY(34px)}}
+</style>
+<section class="sec" id="p-reels" data-on="home reels"><div class="w hd r"><h2>Reels</h2><a href="https://www.instagram.com/kre8tivefilmstudio/">More on Instagram</a></div><div class="w tabs r" id="rt" role="group" aria-label="Reel categories" style="margin-bottom:26px"></div><div class="reels r" id="rl" tabindex="0" aria-label="Reels"></div></section>
+<section class="sec w" id="p-photo" data-on="home photo"><div class="hd r"><h2>Photography</h2><div class="tabs" id="pt" role="group" aria-label="Photo categories"></div></div><div class="wall" id="pw"></div></section>
+<section class="sec w" id="p-graphics" data-on="home graphics"><div class="hd r"><h2>Graphics</h2><div class="tabs" id="gt" role="group" aria-label="Graphics categories"></div></div><div class="wall" id="gw"></div></section>
 
-    <meta http-equiv="Cache-Control" content="max-age=31536000, immutable" />
-    <script type="module" crossorigin src="/assets/index-pi-rvsXv.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DOFK3yQY.css">
-  </head>
-  <body>
-    <div id="app"></div>
+<style>
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(36px,6vw,90px);align-items:center}
+.about figure{margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 90px -50px #000}
+.about figure img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.about h2{font-size:clamp(28px,4vw,52px);margin-bottom:26px}
+.about p{margin:0 0 18px;max-width:52ch;font-size:17px;color:var(--sand)}
+.about p:first-of-type{color:var(--ink);font-size:19px}
+.lead{margin:0;position:relative;height:clamp(300px,48vw,600px);border-radius:26px;overflow:hidden}
+.lead img{position:absolute;left:0;top:-6%;width:100%;height:112%;object-fit:cover;object-position:40% 40%}
+.lead:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#0e0e0ed9)}
+.lead h2{position:absolute;z-index:1;left:clamp(20px,3.4vw,44px);bottom:clamp(20px,3vw,38px);font-size:clamp(27px,5.4vw,70px)}
+[hidden]{display:none!important}
+.ph{padding-top:clamp(40px,6vw,84px)}.ph h1,.pg .hd:first-child:where(#p-reels *,#p-photo *,#p-graphics *) h2{font-size:clamp(30px,7vw,92px)}
+.pg #p-reels,.pg #p-photo,.pg #p-graphics{padding-top:clamp(40px,6vw,84px)}.pg #p-photo h2,.pg #p-graphics h2,.pg #p-reels h2{font-size:clamp(30px,7vw,92px)}.pg #p-photo .hd h2,.pg #p-graphics .hd h2{width:100%}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.jump a{padding:10px 18px;border:1px solid #77736c;border-radius:99px;text-decoration:none;font-size:15px;background:#0f0f0f80;transition:.25s}.jump a:hover{border-color:var(--a);color:var(--a)}
+.pp{animation:pop .7s cubic-bezier(.16,1,.3,1) both}
+.pg #p-bts{padding-top:28px}
+.state{padding-top:clamp(70px,11vw,150px);text-align:center}
+.state h1{font-size:clamp(27px,5.4vw,70px);line-height:1.28;max-width:17em;margin-inline:auto;text-wrap:balance}
+.state img{display:inline-block;height:.86em;aspect-ratio:16/9;object-fit:cover;border-radius:.2em;vertical-align:-.1em;margin-inline:.1em}
+.rows a{display:grid;grid-template-columns:1fr 1.2fr 30px;gap:12px 30px;align-items:center;padding:34px 0;border-top:1px solid var(--line);text-decoration:none}.rows a:last-child{border-bottom:1px solid var(--line)}
+.rows h3{font-size:clamp(21px,2.7vw,38px);transition:color .3s,translate .4s}.rows p{margin:0;color:var(--sand)}
+.rows i{width:12px;height:12px;border:solid var(--sand);border-width:2px 2px 0 0;transition:.3s}.rows a:hover h3{color:var(--a);translate:10px 0}.rows a:hover i{border-color:var(--a);translate:4px -4px}
+@media(max-width:760px){.rows a{grid-template-columns:1fr 20px;padding:26px 0}.rows p{grid-column:1;grid-row:2}}
+.cl{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}.cl li{padding:13px 22px;border:1px solid #ffffff3d;border-radius:99px;font-size:17px;background:#0f0f0f80}
+header nav a[aria-current]:not(.btn){background-size:100% 2px}.mm a[aria-current]{color:var(--a)}
+.go{animation:go .55s cubic-bezier(.16,1,.3,1)}@keyframes go{from{opacity:0;translate:0 26px}}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-block:1px solid var(--line);margin-top:clamp(80px,9vw,120px);padding-block:44px;text-align:center}
+.nums b{display:block;font:800 clamp(34px,5.6vw,72px)/1 Archivo,sans-serif;font-stretch:125%;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:12px;color:var(--sand);font-size:15px;line-height:1.4}
+</style>
+<section class="w state" id="p-about" data-on="about"><h1 class="r">I film sport where it happens: on the court <img src="img/paok.jpg" alt=""> by the track <img src="img/lw-kart-circuit27.jpg" alt=""> and up the mountain <img src="img/st-borovets-3.jpg" alt=""></h1></section>
+<section class="sec w about" data-on="home about">
+<figure class="r"><img loading="lazy" src="img/george-bw.jpg" alt="George Kalogiannidis filming pitchside with a rigged camera"></figure>
+<div class="r" style="--w:.12s"><h2>George Kalogiannidis</h2>
+<p>Videographer and video editor, based in Greece.</p>
+<p>I have been a video editor for the past four years, and filmmaking is now my main focus. I take each project from the first idea to the final cut: concept, camera, edit.</p>
+<p>My camera has been pitchside at the Greek Cup Final and the European Qualifiers, courtside in the EuroCup and trackside with the Hellenic Kart Championship.</p>
+<p>Off set you will find me outdoors, training, or trying out a new way to shoot something.</p>
+<a class="btn" style="margin-top:14px" href="#contact"><i></i>Work with us</a></div>
+</section>
+<section class="sec w" data-on="about"><div class="hd r"><h2>What I do</h2></div><div class="rows">
+<a class="r" href="#films"><h3>Films</h3><p>Game days, training and aftermovies for clubs and players. Promos, documentaries, podcasts and drone.</p><i></i></a>
+<a class="r" href="#photo"><h3>Photography</h3><p>Basketball, karting, gymnastics and running, plus podcast sets and real estate.</p><i></i></a>
+<a class="r" href="#graphics"><h3>Graphics</h3><p>Sports posters, and posts and stories for travel.</p><i></i></a>
+<a class="r" href="#bts"><h3>Behind the scenes</h3><p>How it looks from my side of the camera.</p><i></i></a></div></section>
+<section class="sec w" data-on="about"><div class="hd r"><h2>Worked with</h2></div><ul class="cl r"><li>PAOK BC</li><li>Aris BC</li><li>Hellenic Football Federation</li><li>OMAE</li><li>Saucony</li><li>Brooks</li><li>Agrimac</li><li>Graecus</li><li>Explosivo</li><li>Stylianou Gymnastics</li><li>Soul Scissors</li><li>Lefteris Liotopoulos</li><li>Peter Simeonov</li><li>Her Zone</li><li>Kotetsi Podcast</li><li>Unipod</li></ul></section>
+<section class="sec" id="p-bts" data-on="home bts">
+<div class="w"><figure class="lead r"><img data-p src="img/bt-d1.jpg" alt="George in profile, leaning in to his camera at dusk"><h2>Behind the scenes</h2></figure>
+<div class="tabs r" id="bt" role="group" aria-label="Behind the scenes" style="margin:26px 0"></div><div class="wall" id="bw"></div></div></section>
+<div class="w nums" data-on="home about"><div class="r"><b data-n="21">21</b><span>films on YouTube</span></div><div class="r" style="--w:.12s"><b data-n="7">7</b><span>sports filmed</span></div><div class="r" style="--w:.24s"><b data-n="4">4</b><span>years editing</span></div></div>
+</main>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/vue@3.3.4/dist/vue.global.prod.js"
-      defer
-    ></script>
+<style>
+#film{padding:clamp(40px,7vh,80px) 0 0}
+.on #home{display:none}body:not(.on) #film{display:none}
+.fh{text-align:center}.fh>p{margin:0 0 14px;color:var(--a)}
+.fh h1{font-size:clamp(30px,5.6vw,76px);text-wrap:balance}
+.back{display:inline-block;padding:10px 0;margin-bottom:20px;font-size:15px}
+.info{display:grid;grid-template-columns:auto auto;justify-content:center;gap:24px 34px;margin:52px 0 64px;text-align:left}
+.info dt{text-align:right;color:var(--dim);text-transform:uppercase;font-size:15px;line-height:26px}.info dd{margin:0;font-size:17px;line-height:26px}
+.tbc{color:var(--dim);font-style:italic}
+.vid{position:relative;display:block;aspect-ratio:16/9;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 60px 120px -50px #000;text-decoration:none}
+.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.vid .play{left:50%;top:50%;width:92px;height:92px;margin:-46px}
+.vid .play:after{left:38px;top:32px;border-width:14px 0 14px 22px}
+.vid em{position:absolute;z-index:4;inset:auto 0 0;padding:60px 20px 20px;font-style:normal;font-size:15px;background:linear-gradient(transparent,#000c)}
+.row{overflow:hidden;padding:clamp(56px,7vw,96px) 0}
+.row div{display:flex;gap:20px;width:max-content;animation:mq var(--s,60s) linear infinite}
+.row:hover div{animation-play-state:paused}
+.row img{height:clamp(170px,23vw,310px);width:auto;max-width:none;border-radius:22px}
+@media(prefers-reduced-motion:reduce){.row{overflow-x:auto}}
+.shoot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:36px 70px;padding-bottom:clamp(80px,10vw,130px)}
+.shoot h2{font-size:clamp(26px,3.6vw,46px);margin-bottom:22px}
+.shoot p{margin:0;font-size:18px;max-width:40ch;color:var(--sand)}
+.spec{margin:0}.spec div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.spec dt{color:var(--dim)}.spec dd{margin:0}
+</style>
+<main id="film"></main>
+<dialog id="lb" aria-label="Photo viewer"><button type="button" class="xx" aria-label="Close"></button><button type="button" class="pv" aria-label="Previous photo"></button><figure><img src="data:," alt=""></figure><p aria-live="polite"></p><button type="button" class="nx" aria-label="Next photo"></button></dialog>
 
-    <script>
-      window.addEventListener("load", () => {
-        let script = document.createElement("script");
-        script.src = "/src/extra.js";
-        script.defer = true;
-        document.body.appendChild(script);
-      });
-    </script>
-  </body>
+<style>
+.cta{text-align:center;padding:clamp(140px,16vw,210px) 20px 130px;background:radial-gradient(70% 70% at 50% 112%,var(--c),transparent)}
+.cta h2{font-size:clamp(25px,6vw,82px)}
+.cta .acts{margin-top:52px;align-items:center;gap:18px 30px}
+.ct{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;margin:56px 0 0;font-size:17px;color:var(--sand)}
+.pcontact .cta{min-height:calc(100svh - 90px);display:grid;align-content:center;padding-block:60px 90px}
+footer{background:#101010;padding:44px 0 110px;color:var(--sand);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer .fl{align-items:center;justify-content:flex-start;gap:26px;margin-bottom:34px}.fl img{height:84px}.fl img+img{height:26px}
+footer a{margin-right:26px;display:inline-block;padding:6px 0}
+</style>
+<section class="cta" id="p-contact"><h2 class="r">Let's film<br>your next event</h2>
+<div class="acts r" style="--w:.2s"><a class="btn" href="mailto:kre8tivefilmstudio@gmail.com"><i></i>Get in touch</a><a href="mailto:kre8tivefilmstudio@gmail.com">kre8tivefilmstudio@gmail.com</a></div><p class="ct" data-on="contact" hidden><a href="tel:+306974203701">+30 6974 203701</a><a href="https://www.instagram.com/kre8tivefilmstudio/">@kre8tivefilmstudio</a><span>Based in Thessaloniki, Greece</span></p></section>
+<footer><div class="w fl"><img src="img/logo.png" alt=""><img src="img/logo-word.svg" alt="Kre8tive"></div><div class="w"><span>Kre8tive Films, Thessaloniki. <a style="margin:0" href="tel:+306974203701">+30 6974 203701</a></span><span><a href="https://www.instagram.com/kre8tivefilmstudio/">Instagram</a><a href="https://www.youtube.com/@georgekalogiannidis">YouTube</a><a href="https://www.facebook.com/profile.php?id=100000326287497">Facebook</a></span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)'),root=document.documentElement;
+// YouTube plays inside the page on a normal web address; the claude.ai preview and local files cannot embed it
+const EMBED=/^https?:$/.test(location.protocol)&&!/claude|anthropic|localhost/i.test(location.hostname);
+const FILMS=[{"id":"paok","t":"PAOK v Bosna","k":"Behind the scenes","sub":"EuroCup, behind the scenes","y":"2026","v":"qz_5DZsahmE","p":"paok","st":["st-paok-1.jpg","st-paok-2.jpg","st-paok-3.jpg","st-paok-4.jpg","st-paok-5.jpg","st-paok-6.jpg","st-paok-7.jpg"],"line":"The atmosphere. The energy. The game.","s":[["Sport","Basketball"],["Competition","EuroCup"],["Running time","2:33"]],"c":"PAOK BC","g":"main"},
+{"id":"aris","t":"Aris Bettson v Neptunas","k":"Aftermovie","sub":"EuroCup aftermovie","y":"2026","v":"9T0_0wqKfKU","p":"aris-t2","st":["st-aris-1.jpg","st-aris-2.jpg","st-aris-3.jpg","st-aris-4.jpg","st-aris-5.jpg","st-aris-6.jpg","st-aris-7.jpg"],"line":"The best moments of a EuroCup night, on the court and in the stands.","s":[["Sport","Basketball"],["Competition","EuroCup 2025-26"],["Camera","Sony FX30"],["Lenses","Sony 70-200 f/4, Sigma 18-50 f/2.8"],["Running time","3:31"]],"c":"Aris BC","g":"main"},
+{"id":"liotopoulos","t":"Lefteris Liotopoulos","k":"Off-season training","sub":"Off-season training","y":"2026","v":"u2vtpYtErtI","p":"lioto","st":["st-lioto-1.jpg","st-lioto-2.jpg","st-lioto-3.jpg","st-lioto-4.jpg","st-lioto-5.jpg","st-lioto-6.jpg","st-lioto-7.jpg","st-lioto-8.jpg"],"line":"A summer of skill work with the Greek guard, before he goes back to college basketball at St. John's.","s":[["Sport","Basketball"],["Location","Basketball Airdome SKG"],["With","Coach Giorgos Kyriazis"],["Running time","3:42"]],"c":"Lefteris Liotopoulos","g":"main"},
+{"id":"simeonov","t":"Peter Simeonov","k":"Player development","sub":"Player development","y":"2026","v":"ewneXvStEl0","p":"simeonov","st":["st-simeonov-1.jpg","st-simeonov-2.jpg","st-simeonov-3.jpg","st-simeonov-4.jpg","st-simeonov-5.jpg","st-simeonov-6.jpg","st-simeonov-7.jpg","st-simeonov-8.jpg","st-simeonov-9.jpg"],"line":"One session, one player, one coach.","s":[["Sport","Basketball"],["With","Coach Kyriazis"],["Running time","2:31"]],"c":"Peter Simeonov","g":"main"},
+{"id":"karting","t":"Karting Greece","k":"Race day film","sub":"Circuit27","y":"2025","v":"OZfIknDLO0k","p":"kart-t3","st":["st-kart-1.jpg","st-kart-2.jpg","st-kart-3.jpg","st-kart-4.jpg","st-kart-5.jpg","st-kart-6.jpg","st-kart-7.jpg"],"line":"Smooth overtakes and tight corners on race day.","s":[["Sport","Motorsport"],["Track","Circuit27"],["Camera","Sony FX30"],["Lenses","Sony 70-200 f/4, Sigma 18-50 f/2.8"],["Running time","0:31"]],"c":"OMAE","g":"main"},
+{"id":"kart-championship","t":"Hellenic Kart Championship","k":"Race day film","sub":"Circuit27","y":"2025","v":"bgEW-0TC9N8","p":"lw-kart-circuit27","st":["st-kchamp-1.jpg","st-kchamp-2.jpg","st-kchamp-3.jpg","st-kchamp-4.jpg","st-kchamp-5.jpg","st-kchamp-6.jpg"],"line":"Race day of the 2025 Autovision Hellenic Kart Championship in Thessaloniki.","s":[["Sport","Motorsport"],["Track","Circuit27"],["Camera","Sony FX30"],["Lenses","Sony 70-200 f/4, Sigma 18-50 f/2.8"],["Running time","1:06"]],"c":"OMAE","g":"main"},
+{"id":"gymnastics","t":"Stylianou Gymnastics","k":"2026 trailer","sub":"2026 trailer","y":"2026","v":"9nAdqYlkn8M","p":"gym-t2","st":["st-gym-1.jpg","st-gym-2.jpg","st-gym-3.jpg","st-gym-4.jpg","st-gym-5.jpg","st-gym-6.jpg","st-gym-7.jpg"],"line":"Strength, balance and technique, in slow motion.","s":[["Sport","Gymnastics"],["Camera","Sony FX30"],["Lenses","Sony 70-200 f/4, Sigma 18-50 f/2.8"],["Running time","2:13"]],"c":"Stylianou","g":"main"},
+{"id":"road","t":"The Road Never Ends","k":"Running film","sub":"Running","y":"2026","v":"G8rgZbRF3mI","p":"lw-road","st":["st-run-1.jpg","st-run-2.jpg","st-run-3.jpg","st-run-4.jpg","st-run-5.jpg","st-run-6.jpg","st-run-7.jpg"],"line":"Pace, rhythm and endurance on an open road at sunset.","s":[["Sport","Running"],["Camera","Sony FX30, Blackmagic 6K"],["Drone","DJI Mavic 3 Classic"],["Running time","0:55"]],"c":"Saucony","g":"main"},
+{"id":"deskati-farm","t":"Deskati Farm","k":"Documentary","sub":"Customer story, 2026","y":"2026","v":"ZXZnce7rnw8","p":"farm","st":["st-farm-1.jpg","st-farm-2.jpg","st-farm-3.jpg","st-farm-4.jpg","st-farm-5.jpg","st-farm-6.jpg"],"line":"The owner of a farm in Deskati, Grevena, talks about his work and the machines he relies on.","s":[["Field","Farming"],["Location","Deskati, Grevena"],["Running time","4:06"]],"c":"Agrimac","g":"doc"},
+{"id":"graecus-promo","t":"Graecus, Feel the Precision","k":"Promo","sub":"Promo, EIMA 2026","y":"2026","v":"4uXm_AFqluo","p":"gpromo","st":["st-gpromo-1.jpg","st-gpromo-2.jpg","st-gpromo-3.jpg","st-gpromo-4.jpg","st-gpromo-5.jpg","st-gpromo-6.jpg"],"line":"An excavator, detail by detail, on its way to EIMA International 2026.","s":[["Field","Machinery"],["Running time","0:54"]],"c":"Agrimac Graecus","g":"agr"},
+{"id":"graecus-poetry","t":"Graecus, Power in Motion","k":"Poetry","sub":"Poetry, 2026","y":"2026","v":"0fa9xSPQNaw","p":"lw-graecus-poetry","st":["st-gpoetry-1.jpg","st-gpoetry-2.jpg","st-gpoetry-3.jpg","st-gpoetry-4.jpg","st-gpoetry-5.jpg","st-gpoetry-6.jpg"],"line":"Dust, stone and machines at work in the quarry.","s":[["Field","Machinery"],["Running time","2:24"]],"c":"Agrimac Graecus","g":"agr"},
+{"id":"soul-scissors","t":"Soul Scissors","k":"Brand promo","sub":"Brand promo, hair salon","y":"2025","v":"5DFGGo7uapE","p":"lw-soul-scissors","st":["st-salon-1.jpg","st-salon-2.jpg","st-salon-3.jpg","st-salon-4.jpg","st-salon-5.jpg","st-salon-6.jpg","st-salon-7.jpg"],"line":"Haircuts, styling and the mood inside the salon.","s":[["Field","Brand promo"],["Camera","Sony FX30"],["Lenses","Sony 70-200 f/4, Sigma 18-50 f/2.8"],["Running time","1:01"]],"c":"Soul Scissors","g":"more"},
+{"id":"vermio","t":"Mount Vermio, 4 Peaks","k":"Travel film","sub":"Hiking, travel film","y":"2025","v":"YgYCWIM9h-g","p":"vermio","st":["st-vermio-1.jpg","st-vermio-2.jpg","st-vermio-3.jpg","st-vermio-4.jpg","st-vermio-5.jpg","st-vermio-6.jpg"],"line":"A group hike over four peaks, from the beech forest up to the ridge.","s":[["Field","Hiking"],["Camera","Sony FX30, Blackmagic 6K"],["Drone","DJI Mavic 3 Pro"],["Running time","1:23"]],"c":"Explosivo","g":"more"},
+{"id":"sithonia","t":"Coastal Cycling, Sithonia","k":"Bike vlog 01","sub":"Cycling, bike vlog 01","y":"2026","v":"gPFgCQgvao4","p":"lw-sithonia","st":["st-bike-1.jpg","st-bike-2.jpg","st-bike-3.jpg","st-bike-4.jpg","st-bike-5.jpg","st-bike-6.jpg","st-bike-7.jpg"],"line":"Two friends, two bikes and the roads that meet the sea in Chalkidiki.","s":[["Sport","Cycling"],["Location","Sithonia, Chalkidiki"],["With","Kosmas Grekos"],["Running time","8:17"]],"c":"Personal","g":"more"},
+{"id":"explosivo-teen-team","t":"Explosivo Teen Team","k":"Ski and snowboard trip","sub":"Ski and snowboard trip","y":"2025","v":"1CuMfKWDj4Q","p":"teen","st":["st-teen-1.jpg","st-teen-2.jpg","st-teen-3.jpg","st-teen-4.jpg","st-teen-5.jpg","st-teen-6.jpg"],"line":"A day on the slopes with the Explosivo teen team.","s":[["Field","Ski and snowboard"],["Running time","3:12"]],"c":"Explosivo","g":"more"},
+{"id":"thessaloniki","t":"Cinematic Thessaloniki","k":"City film","sub":"City film","y":"2025","v":"My_rKhSQZbU","p":"lw-thessaloniki","st":["st-thess-1.jpg","st-thess-2.jpg","st-thess-3.jpg","st-thess-4.jpg","st-thess-5.jpg","st-thess-6.jpg"],"line":"The waterfront, the White Tower and the people walking past.","s":[["Location","Thessaloniki"],["Camera","Sony FX30"],["Running time","0:41"]],"c":"Personal","g":"more"},
+{"id":"short-story","t":"Short Cinematic Story","k":"Short film","sub":"Short film","y":"2025","v":"85hMoQWRNZg","p":"lw-short-story","st":["st-story-1.jpg","st-story-2.jpg","st-story-3.jpg","st-story-4.jpg"],"line":"Half a minute of close-ups: an eye, a screen, a timeline.","s":[["Camera","Sony FX30"],["Running time","0:30"]],"c":"Personal","g":"more"},
+{"id":"borovets","t":"Borovets Xmas Night Run","k":"Snowboard","sub":"Snowboard, 2026","y":"2026","v":"H19LtE01QiQ","p":"lw-borovets","st":["st-borovets-1.jpg","st-borovets-2.jpg","st-borovets-3.jpg","st-borovets-4.jpg","st-borovets-5.jpg","st-borovets-6.jpg","st-borovets-7.jpg","st-borovets-8.jpg"],"line":"A night run in Borovets, under the lights and the falling snow.","s":[["Sport","Snowboard"],["Location","Borovets, Bulgaria"],["Running time","1:35"]],"c":"Personal","g":"snow"},
+{"id":"snow-chaos","t":"Snow Chaos with the Crew","k":"Snowboard","sub":"Snowboard, 2026","y":"2026","v":"4dz-U6k3G1g","p":"lw-snow-chaos","st":["st-chaos-1.jpg","st-chaos-2.jpg","st-chaos-3.jpg","st-chaos-4.jpg","st-chaos-5.jpg","st-chaos-6.jpg"],"line":"Fresh snow and tree runs at 3-5 Pigadia.","s":[["Sport","Snowboard"],["Location","3-5 Pigadia"],["Camera","GoPro Hero 13"],["Running time","3:27"]],"c":"Personal","g":"snow"},
+{"id":"snow-therapy","t":"Snow Therapy","k":"Snowboard","sub":"Snowboard, 2026","y":"2026","v":"czX-QK4Ceec","p":"lw-snow-therapy","st":["st-therapy-1.jpg","st-therapy-2.jpg","st-therapy-3.jpg","st-therapy-4.jpg","st-therapy-5.jpg","st-therapy-6.jpg"],"line":"Powder lines in Bansko on a day of heavy snow.","s":[["Sport","Snowboard"],["Location","Bansko, Bulgaria"],["Camera","GoPro Hero 13"],["Running time","2:19"]],"c":"Personal","g":"snow"},
+{"id":"bansko","t":"Bansko Powder Run","k":"Snowboard","sub":"Snowboard, 2025","y":"2025","v":"drOUUWyDtOU","p":"lw-bansko","st":["st-bansko-1.jpg","st-bansko-2.jpg","st-bansko-3.jpg","st-bansko-4.jpg","st-bansko-5.jpg","st-bansko-6.jpg","st-bansko-7.jpg"],"line":"A powder day in Bansko, filmed on the board.","s":[["Sport","Snowboard"],["Camera","GoPro Hero 13"],["Running time","2:18"]],"c":"Personal","g":"snow"},
+{"id":"freedom-run","t":"Freedom Run","k":"Snowboard","sub":"Snowboard, 2025","y":"2025","v":"lflcWzRZ1rM","p":"lw-freedom-run","st":["st-freedom-1.jpg","st-freedom-2.jpg","st-freedom-3.jpg","st-freedom-4.jpg","st-freedom-5.jpg","st-freedom-6.jpg"],"line":"Blue sky, an open slope and the simple things.","s":[["Sport","Snowboard"],["Running time","2:21"]],"c":"Personal","g":"snow"},
+{"id":"leave-your-worries","t":"Leave Your Worries Under the Mountain","k":"Snowboard","sub":"Snowboard, 2025","y":"2025","v":"64UVKQ98Jp4","p":"lw-leave-your-worries","st":["st-worries-1.jpg","st-worries-2.jpg","st-worries-3.jpg","st-worries-4.jpg","st-worries-5.jpg","st-worries-6.jpg"],"line":"Sun, powder and a run through the trees.","s":[["Sport","Snowboard"],["Running time","2:46"]],"c":"Personal","g":"snow"},
+{"id":"pigadia-crew","t":"3-5 Pigadia with the Crew","k":"Snowboard","sub":"Snowboard, 2024","y":"2024","v":"D0CqVmD571E","p":"lw-pigadia-crew","st":["st-pigadia-1.jpg","st-pigadia-2.jpg","st-pigadia-3.jpg","st-pigadia-4.jpg","st-pigadia-5.jpg","st-pigadia-6.jpg"],"line":"An easy day on the mountain with friends.","s":[["Sport","Snowboard"],["Location","3-5 Pigadia"],["Running time","2:21"]],"c":"Personal","g":"snow"},
+{"id":"greece-women-training","t":"Greece Women, official training","k":"Official training","sub":"30 Nov 2026","y":"2026","v":"7HJyx5Yxm9E","p":"nit-yt","st":["st-nit-1.jpg","st-nit-2.jpg","st-nit-3.jpg","st-nit-4.jpg","st-nit-5.jpg","st-nit-6.jpg","st-nit-7.jpg"],"line":"The official session in Belfast, before the friendly with Northern Ireland.","s":[["Sport","Football"],["Team","Greece Women"],["Uploaded","30 Nov 2026"],["Running time","2:59"]],"c":"Hellenic Football Federation","r":"Video","g":"hff"},
+{"id":"northern-ireland-greece","t":"Northern Ireland v Greece","k":"Match day, side camera","sub":"28 Nov 2026","y":"2026","v":"aIjmCbFrz70","p":"ni-yt","st":["st-ni-1.jpg","st-ni-2.jpg","st-ni-3.jpg","st-ni-4.jpg","st-ni-5.jpg","st-ni-6.jpg"],"line":"A friendly of the women's national team, seen from the touchline.","s":[["Sport","Football"],["Team","Greece Women"],["Match","Friendly"],["Uploaded","28 Nov 2026"],["Running time","2:29"]],"c":"Hellenic Football Federation","r":"Video","g":"hff"},
+{"id":"greece-germany-training","t":"Greece, before Germany","k":"Official training","sub":"3 Oct 2026","y":"2026","v":"d7nh4jhTU8Q","p":"ger-yt","st":["st-ger-1.jpg","st-ger-2.jpg","st-ger-3.jpg","st-ger-4.jpg","st-ger-5.jpg","st-ger-6.jpg","st-ger-7.jpg"],"line":"The official training session before the Nations League match with Germany.","s":[["Sport","Football"],["Team","Greece"],["Competition","UEFA Nations League"],["Uploaded","3 Oct 2026"],["Running time","0:57"]],"c":"Hellenic Football Federation","r":"Video","g":"hff"},
+{"id":"grooming","t":"Grooming Before Sunrise","k":"Drone","sub":"Drone, 2026","y":"2026","v":"-qhwOfQZTOI","p":"d-groom","st":["st-groom-1.jpg","st-groom-2.jpg","st-groom-3.jpg","st-groom-4.jpg","st-groom-5.jpg","st-groom-6.jpg"],"line":"Snow groomers at work on the slopes of 3-5 Pigadia, before the sun comes up.","s":[["Location","3-5 Pigadia"],["Running time","1:00"]],"c":"Personal","g":"drone"},
+{"id":"norway","t":"Norway from Above","k":"Drone","sub":"Drone, 2025","y":"2025","v":"2yN4Vy3THEM","p":"d-norway","st":["st-norway-1.jpg","st-norway-2.jpg","st-norway-3.jpg","st-norway-4.jpg","st-norway-5.jpg","st-norway-6.jpg"],"line":"Fjords, beaches and fishing villages, seen from the air.","s":[["Location","Norway"],["Running time","3:58"]],"c":"Personal","g":"drone"},
+{"id":"nymfaio","t":"Nymfaio from Above","k":"Drone","sub":"Drone, 2025","y":"2025","v":"HSR3cpVChRI","p":"d-nymfaio","st":["st-nymfaio-1.jpg","st-nymfaio-2.jpg","st-nymfaio-3.jpg","st-nymfaio-4.jpg","st-nymfaio-5.jpg","st-nymfaio-6.jpg"],"line":"Stone houses under the snow in Nymfaio.","s":[["Location","Nymfaio"],["Running time","1:38"]],"c":"Personal","g":"drone"},
+{"id":"vermio-drone","t":"Vermio from Above","k":"Drone","sub":"Drone, 2025","y":"2025","v":"c7egr0K82Uo","p":"d-vermio","st":["st-dvermio-1.jpg","st-dvermio-2.jpg","st-dvermio-3.jpg","st-dvermio-4.jpg","st-dvermio-5.jpg","st-dvermio-6.jpg"],"line":"Autumn on Mount Vermio, from the forest to the rocks at the top.","s":[["Location","Mount Vermio"],["Running time","1:00"]],"c":"Personal","g":"drone"},
+{"id":"her-zone-1","t":"Her Zone, Ep. 1","k":"Podcast","sub":"Θοδωρής Βουλκίδης","y":"2026","v":"jHukvrQYY5A","p":"pod-1","st":[],"line":"A vidcast by Marianna Karadima about the stories behind the athletes.","s":[["Episode","Θοδωρής Βουλκίδης"],["Running time","22:48"]],"c":"Her Zone","r":"Video","g":"pod","h":"Podcast"},
+{"id":"her-zone-2","t":"Her Zone, Ep. 2","k":"Podcast","sub":"Κώστας Κατσουράνης","y":"2026","v":"-T5sKtWHXxM","p":"pod-2","st":[],"line":"A vidcast by Marianna Karadima about the stories behind the athletes.","s":[["Episode","Κώστας Κατσουράνης"],["Running time","1:11:23"]],"c":"Her Zone","r":"Video","g":"pod","h":"Podcast"},
+{"id":"her-zone-3","t":"Her Zone, Ep. 3","k":"Podcast","sub":"Πάνος Φιλιππάκος","y":"2026","v":"MKXQH_9yCpM","p":"pod-3","st":[],"line":"A vidcast by Marianna Karadima about the stories behind the athletes.","s":[["Episode","Πάνος Φιλιππάκος"],["Running time","20:44"]],"c":"Her Zone","r":"Video","g":"pod","h":"Podcast"},
+{"id":"kotetsi-4","t":"Kotetsi Podcast, Ep. 4","k":"Podcast","sub":"Μεταξύ 20 και 30","y":"2025","v":"5df3_Siu4p4","p":"pod-4","st":[],"line":"Mag and Lyd talk about life between twenty and thirty.","s":[["Episode","Μεταξύ 20 και 30"],["Running time","41:28"]],"c":"Kotetsi Podcast","r":"Video","g":"pod","h":"Podcast"},
+{"id":"kotetsi-5","t":"Kotetsi Podcast, Ep. 5","k":"Podcast","sub":"Η γενιά του scrolling","y":"2025","v":"3SA1Jpxt6KU","p":"pod-5","st":[],"line":"Mag and Lyd talk about life between twenty and thirty.","s":[["Episode","Η γενιά του scrolling"],["Running time","27:04"]],"c":"Kotetsi Podcast","r":"Video","g":"pod","h":"Podcast"},
+{"id":"kotetsi-6","t":"Kotetsi Podcast, Ep. 6","k":"Podcast","sub":"Πίσω από το χαμόγελο","y":"2025","v":"2Bzl-1WqZRA","p":"pod-6","st":[],"line":"Mag and Lyd talk about life between twenty and thirty.","s":[["Episode","Πίσω από το χαμόγελο"],["Running time","48:22"]],"c":"Kotetsi Podcast","r":"Video","g":"pod","h":"Podcast"},
+{"id":"kotetsi-7","t":"Kotetsi Podcast, Ep. 7","k":"Podcast","sub":"Καιρός και ψυχική υγεία","y":"2025","v":"YCpSkG9F1v4","p":"pod-7","st":[],"line":"Mag and Lyd talk about life between twenty and thirty.","s":[["Episode","Καιρός και ψυχική υγεία"],["Running time","46:05"]],"c":"Kotetsi Podcast","r":"Video","g":"pod","h":"Podcast"},
+{"id":"unipod-1","t":"Unipod, Ep. 1","k":"Podcast","sub":"Από τη σχολή στην καριέρα","y":"2025","v":"O_PAvnbF_U0","p":"pod-8","st":[],"line":"Students and graduates talk about university life as it is.","s":[["Episode","Από τη σχολή στην καριέρα"],["Running time","23:20"]],"c":"Unipod","r":"Video","g":"pod","h":"Podcast"},
+{"id":"unipod-2","t":"Unipod, Ep. 2","k":"Podcast","sub":"Δύο φορές Πανελλήνιες","y":"2025","v":"TT_-_tC7pT8","p":"pod-9","st":[],"line":"Students and graduates talk about university life as it is.","s":[["Episode","Δύο φορές Πανελλήνιες"],["Running time","19:48"]],"c":"Unipod","r":"Video","g":"pod","h":"Podcast"},
+{"id":"unipod-3","t":"Unipod, Ep. 3","k":"Podcast","sub":"Ένα μάθημα στη σχολή","y":"2025","v":"peLTKCGIuew","p":"pod-10","st":[],"line":"Students and graduates talk about university life as it is.","s":[["Episode","Ένα μάθημα στη σχολή"],["Running time","30:02"]],"c":"Unipod","r":"Video","g":"pod","h":"Podcast"},
+{"id":"unipod-4","t":"Unipod, Ep. 4","k":"Podcast","sub":"Σπουδές στη Βουλγαρία","y":"2026","v":"IBSdRM2nHsg","p":"pod-11","st":[],"line":"Students and graduates talk about university life as it is.","s":[["Episode","Σπουδές στη Βουλγαρία"],["Running time","20:38"]],"c":"Unipod","r":"Video","g":"pod","h":"Podcast"},
+{"id":"unipod-5","t":"Unipod, Ep. 5","k":"Podcast","sub":"Οινολογία Δράμας","y":"2026","v":"3fjK6GPcThU","p":"pod-12","st":[],"line":"Students and graduates talk about university life as it is.","s":[["Episode","Οινολογία Δράμας"],["Running time","26:35"]],"c":"Unipod","r":"Video","g":"pod","h":"Podcast"}];
+const PHOTO=[["PAOK",[["ig-paok-5",1.0],["ig-paok-6",1.0],["ig-paok-7",1.0],["ig-paok-8",1.0],["ig-paok-9",1.0],["ig-paok-10",1.0],["ig-paok-11",1.0],["ig-paok-12",1.0],["ig-paok-1",1.0],["ig-paok-2",1.0],["ig-paok-3",1.0],["ig-paok-4",1.0],["ig-paok-13",1.0
+]]],["Aris",[["ig-aris-1",1.778],["ig-aris-2",1.778],["ig-aris-3",1.778],["ig-aris-4",1.778],["ig-aris-5",1.778],["ig-aris-6",1.778],["ig-aris-7",1.778],["ig-aris-8",1.778],["ig-aris-9",1.778],["ig-aris-10",1.778],["ig-aris-11",1.778],["ig-aris-12",1.778],["ig-aris-13",1.778],["ig-aris-14",1.778],["ig-aris-15",1.778],["ig-aris-16",1.778],["ig-aris-17",1.778],["ig-aris-18",1.778],["ig-aris-19",1.778],["ig-aris-20",1.778],["ig-aris-21",1.778
+]]],["Karting",[["w-kar-8",1.78],["w-kar-16",1.78],["w-kar-4",1.78],["w-kar-23",1.78],["ig-kart-5",1.78],["w-kar-30",1.78],["w-kar-1",1.78],["w-kar-2",1.78],["w-kar-3",1.78],["w-kar-5",1.78],["w-kar-6",1.78],["w-kar-7",1.32],["w-kar-9",1.783],["w-kar-10",1.78],["w-kar-11",1.78],["w-kar-12",1.78],["w-kar-13",1.78],["w-kar-14",1.78],["w-kar-15",1.908],["w-kar-17",1.78],["w-kar-18",1.265],["w-kar-19",1.78],["w-kar-20",1.78],["w-kar-21",1.78],["w-kar-22",3.459],["w-kar-24",1.152],["w-kar-25",1.78],["w-kar-26",1.78],["w-kar-27",1.461],["w-kar-28",1.407],["w-kar-29",1.972],["ig-kart-6",1.78],["ig-kart-20",1.785],["ig-kart-22",1.78],["ig-kart-24",1.78
+]]],["Gymnastics",[["ig-gym-1",1.778],["ig-gym-2",1.778],["ig-gym-3",1.778],["ig-gym-4",1.778],["ig-gym-5",1.778],["ig-gym-6",1.778],["ig-gym-7",1.778],["ig-gym-8",1.778],["ig-gym-9",1.778],["ig-gym-10",1.778],["ig-gym-11",1.778],["ig-gym-12",1.778],["ig-gym-13",1.778],["ig-gym-14",1.778],["ig-gym-15",1.778
+]]],["Running",[["w-run-7",1.778],["w-run-1",1.778],["w-run-2",1.778],["w-run-3",1.778],["w-run-4",1.778],["w-run-5",1.778],["w-run-6",1.778],["w-run-8",1.778],["w-run-9",1.778],["w-run-10",1.778],["w-run-11",1.778
+]]],["Podcast",[["ig-pod-2",1.0],["ig-pod-3",1.0],["ph-podcast-1",0.75],["ph-podcast-2",0.75],["ph-podcast-3",1.333],["ph-podcast-4",0.75],["ph-podcast-5",0.75],["ph-podcast-6",1.333],["ph-podcast-7",0.75],["ph-podcast-8",1.333
+]]],["Real estate",[["w-est-1",1.618],["w-est-2",1.501],["w-est-3",1.501],["w-est-4",1.501],["w-est-5",1.501],["w-est-6",1.628],["w-est-7",0.941],["w-est-8",1.501],["w-est-9",1.628],["w-est-10",0.666],["w-est-11",0.666],["w-est-12",0.562],["w-est-13",0.749],["w-est-14",1.501],["w-est-15",0.666],["w-est-16",0.615],["w-est-17",1.333],["w-est-18",0.499],["w-est-19",0.562],["w-est-20",0.666],["w-est-21",0.61],["w-est-22",0.666],["w-est-23",0.846],["w-est-24",0.666],["w-est-25",0.666],["w-est-26",0.92],["w-est-27",0.666],["w-est-28",1.255],["w-est-29",1.501],["w-est-30",1.497],["w-est-31",1.501],["w-est-32",1.501]]]];
+const GRAPHICS=[["Sports posters",[["fb-g1",0.8],["ph-gsports-2",0.8],["ph-gsports-3",0.8],["ph-gsports-4",0.8],["ph-gsports-5",0.8],["ph-gsports-6",0.8]]],["Explosivo Travel",[["ex-1",0.563],["ex-2",1.0],["ex-3",1.0],["ex-4",1.0],["ex-5",1.0],["ex-6",0.563],["ex-7",1.0],["ex-8",1.0],["ex-9",0.563],["ex-10",1.0],["ex-11",1.0],["ex-12",0.563],["ex-13",1.0],["ex-14",0.563],["ex-15",1.0],["ex-16",1.0],["ex-17",0.563],["ex-18",1.0],["ex-19",1.0],["ex-20",0.563]],"cols"]];
+const REELS=[["r1","DgvKlDBtxx_","PAOK v Bosna","Basketball","9 Dec 2026"],["r2","DgvAEo8yp_2","Game day","Basketball","9 Dec 2026"],["r3","Dgm0viHuY1t","Peter Simeonov","Basketball","6 Dec 2026"],["r4","DgIIZy3IB3k","Peter Simeonov","Basketball","24 Nov 2026"],["r5","DcTeoLMMz-k","Lefteris Liotopoulos","Basketball","21 Aug 2026"],["r6","DUaAcYJDBe9","Aris Bettson","Basketball","6 Feb 2026"],["r8","DgXP-ZXIEZZ","Turn around if…","National teams","30 Nov 2026"],["r9","DgU7V3FBZP-","End of training","National teams","29 Nov 2026"],["r10","DgPxgIjIbmt","Team walk, Belfast","National teams","27 Nov 2026"],["r11","DgN_hnqh0d1","Ready for tomorrow","National teams","26 Nov 2026"],["r18","DWQ_Ck-DPzf","Brooks Glycerin 23","Running","24 Mar 2026"]];
+const yt=v=>'https://www.youtube.com/watch?v='+v;
+function frame(v,bare){const f=document.createElement('iframe');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;f.title='YouTube video';f.src='https://www.youtube-nocookie.com/embed/'+v+'?autoplay=1&mute=1&playsinline=1&rel=0'+(bare?'&controls=0&loop=1&playlist='+v:'');if(bare)f.tabIndex=-1;return f}
+const names=['Greek Cup Final 2026','EuroCup','European Qualifiers','Circuit27','Hellenic Kart Championship','Stylianou Gymnastics','Her Zone','Unipod','Soul Scissors'],run=names.map(n=>`<span>${n}</span>`).join('');
+$('#mq').innerHTML=run+run+`<div aria-hidden="true" style="display:contents">${run+run}</div>`;
+addEventListener('click',e=>{const m=$('.mm');if(m.open&&(!m.contains(e.target)||e.target.tagName==='A'))m.open=false});
+const card=(f,n,c)=>`<article class="r" style="--w:${n%c*.1}s"><a class="th" href="#film-${f.id}" data-v="${f.v}" aria-label="Watch ${f.t}"><img ${n>1||c>2?'loading="lazy" ':''}src="img/${f.p}.jpg" alt=""><span class="play"></span></a><div class="cap"><h3><a class="yt" href="${yt(f.v)}">${f.t}</a></h3><p>${f.sub}</p></div></article>`;
+const G=g=>FILMS.filter(f=>f.g===g);
+$('#f7').innerHTML=G('drone').map((f,n)=>card(f,n,4)).join('');
+const SHOWS=[...new Set(G('pod').map(f=>f.c))],pods=k=>{$$('#ot button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));$('#f8').innerHTML=G('pod').filter(f=>f.c===SHOWS[k]).map((f,n)=>card(f,n,3).replace('class="r"','class="pp"')).join('')};
+$('#ot').innerHTML=SHOWS.map(t=>`<button type="button">${t}</button>`).join('');$$('#ot button').forEach((b,i)=>b.onclick=()=>pods(i));pods(0);
+$('#f1').innerHTML=G('main').map((f,n)=>card(f,n,2)).join('');
+$('#f3').innerHTML=G('hff').map((f,n)=>card(f,n,3)).join('');
+$('#f5').innerHTML=G('doc').map((f,n)=>card(f,n,3)).join('');$('#f6').innerHTML=G('agr').map((f,n)=>card(f,n,3)).join('');
+$('#f4').innerHTML=G('snow').map((f,n)=>card(f,n,3)).join('');
+$('#f2').innerHTML=G('more').map((f,n)=>card(f,n,3)).join('');
+const RT=['All',...new Set(REELS.map(r=>r[3]))].sort((a,b)=>(a==='All'?-1:b==='All'?1:0));
+$('#rt').innerHTML=RT.map(t=>`<button type="button">${t}</button>`).join('');
+const reels=k=>{$$('#rt button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));$('#rl').innerHTML=REELS.filter(r=>!k||r[3]===RT[k]).map(([i,u,t,g,d])=>`<a class="reel" href="https://www.instagram.com/reel/${u}/"><img loading="lazy" src="img/${i}.jpg" alt=""><span class="play"></span><b>${t}<small>${d}</small></b></a>`).join('');$('#rl').scrollLeft=0};
+$$('#rt button').forEach((b,i)=>b.onclick=()=>reels(i));reels(0);
+const lb=$('#lb'),li=lb.querySelector('img'),lt=lb.querySelector('p');let L=[],at=0,nm='';
+const show=k=>{at=(k+L.length)%L.length;li.src='img/'+L[at];li.alt=nm+' '+(at+1);lt.textContent=nm+'  '+(at+1)+' / '+L.length;new Image().src='img/'+L[(at+1)%L.length]};
+const zoom=(list,k,name)=>{L=list;nm=name;show(k);lb.showModal()};
+lb.onclick=e=>{const b=e.target.closest('button');if(!b){if(e.target!==li)lb.close()}else if(b.className==='xx')lb.close();else show(at+(b.className==='nx'?1:-1))};
+lb.onkeydown=e=>{if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)};
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches.length>1?NaN:e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(at+(d<0?1:-1))});
+addEventListener('hashchange',()=>lb.open&&lb.close());
+// every photo of a wall has the same size; a click opens the whole picture
+function wall(tabs,box,data,shape){const pick=k=>{tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));const[t,l,sq]=data[k];box.className='wall '+(sq?'r11':shape||'');
+    box.innerHTML=l.map((p,i)=>`<button type="button" class="tile" style="--i:${i}" aria-label="Open ${t} ${i+1}"><img loading="lazy" src="img/${p[0]}.jpg" alt=""></button>`).join('');
+    [...box.children].forEach((b,i)=>b.onclick=()=>zoom(l.map(p=>p[0]+'.jpg'),i,t))};
+  tabs.innerHTML=data.map(d=>`<button type="button">${d[0]}</button>`).join('');tabs.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>pick(i));pick(0)}
+wall($('#pt'),$('#pw'),PHOTO);wall($('#gt'),$('#gw'),GRAPHICS,'r45');
+const BTS=[["Highlights",[["bt-c2",0.8],["bt-a1",0.75],["bt-e8",0.75],["bt-b4",0.748],["bt-c1",0.8],["bt-a7",0.75],["bt-b5",0.748],["bt-b7",0.746]]],["Greek Cup Final 2026",[["bt-a1",0.75],["bt-a7",0.75],["bt-a2",0.75],["bt-a11",0.75],["bt-a9",0.75],["bt-a4",0.75],["bt-a5",0.75],["bt-a8",0.75],["bt-a10",0.75],["bt-a3",0.75],["bt-a6",0.75],["bt-a12",0.75]]],["European Qualifiers",[["bt-e1",0.75],["bt-e8",0.75],["bt-e2",0.75],["bt-e6",0.75],["bt-e4",0.75],["bt-e3",0.75],["bt-e5",0.75],["bt-e7",0.75],["bt-e9",0.75],["bt-e10",0.75]]],["Nations League",[["bt-b4",0.75],["bt-b2",0.75],["bt-b5",0.75],["bt-b7",0.75],["bt-b3",0.75],["bt-b6",0.75]]],["On set",[["bt-c1",0.75],["bt-c2",0.75],["bt-b12",0.75],["ph-podcast-1",0.75],["ph-podcast-2",0.75],["ph-podcast-4",0.75],["ph-podcast-6",1.333]]]];
+wall($('#bt'),$('#bw'),BTS,'r34');
+
+function count(b){const n=+b.dataset.n;if(still.matches)return;const T=performance.now(),f=t=>{const u=Math.min(1,(t-T)/1400);b.textContent=Math.round(n*(1-Math.pow(1-u,3)));if(u<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;seen.unobserve(e.target);e.target.classList.add('in');const b=e.target.querySelector('[data-n]');if(b)count(b)}),{threshold:.08});
+$$('.r,.beam').forEach(e=>seen.observe(e));
+
+// one muted thumbnail plays at a time: under the pointer, or the one nearest the middle on a phone
+if(EMBED&&!still.matches){let cur=null,tm;const stop=()=>{clearTimeout(tm);cur?.querySelector('iframe')?.remove();cur=null},go=t=>{if(t===cur)return;stop();cur=t;tm=setTimeout(()=>t.append(frame(t.dataset.v,1)),350)};
+  if(matchMedia('(hover:hover)').matches){document.addEventListener('pointerover',e=>{const t=e.target.closest?.('.th[data-v]');if(t)go(t);else if(cur)stop()})}
+  else{let k;addEventListener('scroll',()=>{clearTimeout(k);k=setTimeout(()=>{let b=null,m=innerHeight*.3;$$('#home .th[data-v]').forEach(t=>{const r=t.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-innerHeight/2);if(r.height&&d<m){m=d;b=t}});b?go(b):stop()},260)},{passive:true})}
+  addEventListener('hashchange',stop)}
+
+const mv=()=>document.body.classList.toggle('mv',scrollY>260);addEventListener('scroll',mv,{passive:true});mv();
+const px=$('[data-p]');let tk;addEventListener('scroll',()=>{tk||=requestAnimationFrame(()=>{tk=0;if(still.matches)return;const b=px.parentNode.getBoundingClientRect();px.style.transform=`translateY(${Math.max(-1,Math.min(1,(b.top+b.height/2-innerHeight/2)/innerHeight))*-5}%)`})},{passive:true});
+const film=$('#film');
+// every tab is a page of its own; football, documentaries and snowboard are parts of the films page
+const PAGE={'':'home',top:'home',work:'home',films:'films',football:'films',documentaries:'films',snowboard:'films',podcasts:'films',drone:'films',more:'films',reels:'reels',photo:'photo',graphics:'graphics',bts:'bts',about:'about',contact:'contact'},
+  NAME={home:'',films:'Films',reels:'Reels',photo:'Photography',graphics:'Graphics',bts:'Behind the scenes',about:'About',contact:'Contact'},TITLE=document.title;
+let page='',back={p:'',y:0};
+function view(){const id=location.hash.slice(1),on=location.hash.startsWith('#film-'),i=on?FILMS.findIndex(f=>'#film-'+f.id===location.hash):-1,b=document.body,was=b.classList.contains('on');
+  if(i<0){const p=PAGE[id]||'home',sub=['work','football','documentaries','snowboard','podcasts','drone','more'].includes(id);b.classList.remove('on');film.innerHTML='';
+    if(p!==page||was){page=p;$$('[data-on]').forEach(e=>e.hidden=!e.dataset.on.split(' ').includes(p));
+      b.classList.toggle('pg',p!=='home');b.classList.toggle('pcontact',p==='contact');
+      document.title=(NAME[p]?NAME[p]+' | ':'')+TITLE;
+      $$('header a').forEach(a=>['#'+p,sub&&'#'+id].includes(a.getAttribute('href'))&&p!=='home'?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+      const h=$('#home');h.classList.remove('go');void h.offsetWidth;h.classList.add('go')}
+    if(sub)document.getElementById(id).scrollIntoView({behavior:id==='work'?'smooth':'instant'});
+    else scrollTo({top:was&&back.p===p?back.y:0,behavior:'instant'});return}
+  const f=FILMS[i],n=FILMS[(i+1)%FILMS.length],h=f.st.map(s=>`<img src="img/${s}" alt="">`).join('');
+  film.innerHTML=`<div class="w fh"><a class="back" href="#films">All films</a><p>${f.k}</p><h1><a class="yt" href="${yt(f.v)}">${f.t}</a></h1>
+<dl class="info"><dt>${f.r||'Director'}</dt><dd>George Kalogiannidis</dd>${f.c?`<dt>Client</dt><dd>${f.c}</dd>`:''}<dt>Year</dt><dd>${f.y}</dd></dl>
+${EMBED?'<div class="vid" id="vid"></div>':`<a class="vid" href="${yt(f.v)}"><img src="img/${f.p}.jpg" alt=""><span class="play"></span><em>Plays right here on the live site. In this preview it opens on YouTube.</em></a>`}</div>
+${h?`<div class="row" role="img" aria-label="Stills from ${f.t}"><div style="--s:${f.st.length*7}s">${h+h}${h+h}</div></div>`:'<div style="height:70px"></div>'}
+<section class="w shoot"><div><h2>${f.h||'The shoot'}</h2><p>${f.line}</p></div><dl class="spec">${f.s.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section>
+<div class="w hd"><h2>Next film</h2></div><div class="w films" style="--m:100%"><article><a class="th" style="aspect-ratio:21/9" href="#film-${n.id}" aria-label="Watch ${n.t}"><img src="img/${n.p}.jpg" alt=""><span class="play"></span></a><div class="cap"><h3>${n.t}</h3><p>${n.sub}</p></div></article></div>`;
+  film.querySelectorAll('.row img').forEach((m,k)=>m.onclick=()=>zoom(f.st,k%f.st.length,f.t));
+  if(EMBED)$('#vid').append(frame(f.v));
+  $$('.ct').forEach(e=>e.hidden=true);b.classList.remove('pcontact');b.classList.add('on');$$('header a').forEach(x=>x.getAttribute('href')==='#films'?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));document.title=f.t+' | '+TITLE;scrollTo({top:0,behavior:'instant'})}
+document.addEventListener('click',e=>{if(e.target.closest('a[href^="#film-"]')&&!document.body.classList.contains('on'))back={p:page,y:scrollY}});
+history.scrollRestoration='manual';addEventListener('hashchange',view);view();
+
+}
+</script>
+</body>
 </html>
