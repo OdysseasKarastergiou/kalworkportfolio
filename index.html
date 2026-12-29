@@ -396,7 +396,7 @@ const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retu
 $$('.r,.beam').forEach(e=>seen.observe(e));
 
 // one muted thumbnail plays at a time: under the pointer, or the one nearest the middle on a phone
-if(EMBED&&!still.matches){let cur=null,tm;const stop=()=>{clearTimeout(tm);cur?.querySelector('iframe')?.remove();cur=null},go=t=>{if(t===cur)return;stop();cur=t;tm=setTimeout(()=>t.append(frame(t.dataset.v,1)),350)};
+if(EMBED){let cur=null,tm;const stop=()=>{clearTimeout(tm);cur?.querySelector('iframe')?.remove();cur=null},go=t=>{if(t===cur)return;stop();cur=t;tm=setTimeout(()=>t.append(frame(t.dataset.v,1)),350)};
   if(matchMedia('(hover:hover)').matches){document.addEventListener('pointerover',e=>{const t=e.target.closest?.('.th[data-v]');if(t)go(t);else if(cur)stop()})}
   else{let k;addEventListener('scroll',()=>{clearTimeout(k);k=setTimeout(()=>{let b=null,m=innerHeight*.3;$$('#home .th[data-v]').forEach(t=>{const r=t.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-innerHeight/2);if(r.height&&d<m){m=d;b=t}});b?go(b):stop()},260)},{passive:true})}
   addEventListener('hashchange',stop)}
@@ -431,7 +431,7 @@ ${h?`<div class="row" role="img" aria-label="Stills from ${f.t}"><div style="--s
 document.addEventListener('click',e=>{if(e.target.closest('a[href^="#film-"]')&&!document.body.classList.contains('on'))back={p:page,y:scrollY}});
 // six short trailers, one player: starts muted when it comes into view, moves on by itself
 {const T=[['karting','Karting','karting'],['gymnastics','Gymnastics','gymnastics'],['running','Running','road'],['pigadia','3-5 Pigadia','grooming'],['vermio','Vermio','vermio-drone'],['nymfaio','Nymfaio','nymfaio']],
-  box=$('#tv'),v=$('#tv video'),bar=$('.tb i'),two=n=>String(n+1).padStart(2,'0');let at=0,vis=false,hold=still.matches,loaded=-1;
+  box=$('#tv'),v=$('#tv video'),bar=$('.tb i'),two=n=>String(n+1).padStart(2,'0');let at=0,vis=false,hold=false,loaded=-1;
   $('#tn').innerHTML='<button type="button" class="ar" aria-label="Previous trailer"></button>'+T.map((t,i)=>`<button type="button" data-i="${i}" aria-label="${t[1]}">${two(i)}</button>`).join('')+'<button type="button" class="ar" aria-label="Next trailer"></button>';
   const lab=()=>{$('#tp').textContent=hold?'Play':'Pause';$('#ts').textContent=v.muted?'Unmute':'Mute'},
   run=()=>{if(vis&&!hold){if(loaded!==at){v.src=`vid/${T[at][0]}.mp4`;loaded=at}v.play().catch(()=>{})}else v.pause()},
